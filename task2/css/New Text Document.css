@@ -1,0 +1,49 @@
+img{
+   
+    height:300px;
+    width:300px;
+    border-radius:150px ;
+}
+.h11{
+    background-color: beige;
+    color:black;
+    width:300px;
+
+}
+body{
+    background-color: rgba(128, 128, 128, 0.449);
+}
+.p1{
+    background-color: white;
+    width:280px;
+}
+.button1{
+    color:black;
+    background-color: beige;
+    height:30px;
+    width:130px;
+    border-radius:10px ;      
+}
+div{
+    background-color: white;
+    width:280px;
+    height:20px;
+
+}
+.span1{
+    font-size:20;
+}
+.button2{
+    color:black;
+    background-color: beige;
+    height:30px;
+    width:200px;
+    border-radius:10px ;  
+}
+.button3{
+    color:black;
+    background-color: beige;
+    height:30px;
+    width:200px;
+    border-radius:10px ;  
+}

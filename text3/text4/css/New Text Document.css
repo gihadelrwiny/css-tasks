@@ -1,0 +1,81 @@
+/* Header */
+.header {
+    text-align: center;
+    color: white;
+}
+.header:hover {
+    font-style: italic;
+}
+
+/* Divider line */
+.div1 {
+    height: 3px;
+    width: 80px;
+    background-color: white;
+    margin: auto;
+    margin-top: -18px;
+    transition: all 0.3s ease;
+}
+.div1:hover {
+    width: 150px;
+}
+
+/* Main Cards */
+.div2, .div3, .div4 {
+    height: 450px;
+    width: 300px;
+    background-color: rgba(0, 170, 255, 0.78);
+    border-radius: 4px;
+    float: left;
+    margin: 50px 90px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+.div2:hover, .div3:hover, .div4:hover {
+    height: 500px;
+    width: 320px;
+    background-color: rgba(0, 94, 255, 0.78);
+    margin: 50px 100px;
+}
+
+/* Text inside cards */
+.p1, .p2, .p3 {
+    color: white;
+}
+.t1, .t2, .t3 {
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/* Circle icons */
+.div5, .div6, .div7 {
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    background-color: blue;
+    float: left;
+    margin: 0px 105px;
+    text-align: center;
+}
+.k1 {
+    font-size: 20px;
+    line-height: 100px; /* يخلي النص في النص تمام */
+    color: white;
+}
+
+/* Buttons */
+button {
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+button:hover {
+    background-color: rgba(41, 33, 119, 0.82);
+    width: 150px;
+    height: 30px;
+}
